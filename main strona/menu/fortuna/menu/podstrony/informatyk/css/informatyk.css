@@ -1,0 +1,173 @@
+html
+{
+  scroll-behavior: smooth;
+}
+body
+{
+ background-image:url(../image/tło.webp);
+ color:white;
+ margin: 0;
+
+}
+ .wrapper
+{
+
+  width: 57%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+} 
+
+.header
+{
+
+  background-image:url(../image/img.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+}
+.title
+{  
+    color: #FFF103;
+    font-size: 2.5rem;
+    font-weight: 400;
+    position: absolute;
+    top: 18px;
+    left: 10px;
+}
+.menu
+{
+  font-size:140%;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  background-color:black;
+  height: 80px;
+  gap: 40px;
+}
+.menu a
+{
+  color:white;
+  text-decoration: none;
+  background-color: black;
+  margin: 0;
+  transition: 0.3s;
+} 
+.menu a:hover
+{
+  color:rgb(181, 7, 244);
+}
+.info
+{
+  font-size:30px;
+  line-height: 2;
+}
+.tek1
+{
+  font-size:25px;
+  margin-top: 100px;
+}
+.link
+{
+  color: white;
+  text-decoration: none;
+  position: relative;
+  text-decoration: none;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+.link::after
+{
+  content: "";
+  position:absolute;
+  left: 50%;
+  bottom:0;
+  width: 0;
+  height: 3px;
+  background-color: yellow;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+.link:hover::after
+{
+  width: 100%;
+}
+.tek2
+{
+  font-size:25px;
+  margin-top: 100px;
+}
+
+.tek3
+{
+  font-size:25px;
+  margin-top: 100px;
+}
+
+.tek4
+{
+  font-size:25px;
+  margin-top: 100px;
+  margin-bottom: 300px;
+}
+.text
+{
+  color:yellow;
+}
+.border
+{
+  border: 2px solid yellow;
+  padding: 8% 8%;
+  border-radius: 50px;
+  height:auto; 
+}
+.ul
+{
+  color: yellow;
+}
+.footer
+{
+  background: rgb(16, 16, 16);
+  color: whitesmoke;
+  text-align: center;
+  padding: 3%;
+  background-size:auto;
+  display: flex;
+  flex-direction: row;
+}
+.information
+{
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+.address
+{
+  display: flex;
+  flex-direction: column;
+  gap: 5px; 
+}
+.phone
+{
+  display: flex;
+  flex-direction: column;
+  gap: 5px; 
+}
+.e-mail
+{
+  display: flex;
+  flex-direction: column;
+  gap: 5px; 
+}
+.photo
+{
+  display: flex;
+
+}
+.prawa
+{
+color:rgb(94, 94, 24);
+}
